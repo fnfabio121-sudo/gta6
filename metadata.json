@@ -1,0 +1,6 @@
+{
+  "name": "ACERVO GTA VI",
+  "description": "Área de membros: biblioteca de vídeos para assistir e baixar.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
